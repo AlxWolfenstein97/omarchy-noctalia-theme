@@ -1,9 +1,5 @@
 # Noctalia — Omarchy theme
 
-<p align="center">
-  <img src="icon.png" alt="Noctalia's owl on a crescent moon" width="200" />
-</p>
-
 A port of [Noctalia](https://github.com/noctalia-dev/noctalia-shell)'s own
 built-in **Noctalia** dark palette to [Omarchy](https://omarchy.org/): a
 moonlit indigo night, a pale moon-yellow accent, and soft pastel terminal
@@ -19,6 +15,10 @@ got a theme of its own.
 No Omarchy port of the Noctalia palette turned up, only a
 [menu port](https://github.com/Misakait/noctalia-omarchy-menu) for running
 Noctalia itself. **Not affiliated with or endorsed by the Noctalia project.**
+
+<p align="center">
+  <img src="logo.png" alt="Noctalia's logo: an owl on a crescent moon" width="240" />
+</p>
 
 ![Desktop preview](preview.png)
 
@@ -82,15 +82,14 @@ yellow as `primary`, so the artwork doesn't hide an orange either.
 | 2 | Crescent above lavender clouds | ✓ | |
 | 3 | Crescent in a starfield | ✓ | |
 | 4 | Milky Way over a quiet house | ✓ | |
-| last | `omarchy.png`: the Omarchy mark in the theme's accent | none, on purpose | sheen |
+| last | `omarchy.png`: the Omarchy mark in the theme's accent | none, on purpose | none, on purpose |
 
 **The last wall** is the one Omarchy draws for a theme that ships no
 wallpapers: the Omarchy mark in `accent` on `background`, made with Omarchy's
 own `omarchy-theme-bg-generate`. It's here as a real wall for anyone who'd
 rather have plain colors that match, the same way the boot splash, login and
-shutdown screens now follow the theme. It's the one wall with no intro. Its
-loop does the About screen's sheen: a bright band leans across the mark at 45
-degrees, rests, and leans across again.
+shutdown screens now follow the theme. It stays completely still: no intro,
+no loop.
 
 **Intros and loops.** Each wallpaper has an intro in
 `backgrounds/intros/<wallpaper-stem>.mp4` that rises out of the theme's
@@ -110,7 +109,7 @@ retune, swap in your own, or turn intros off with
 | `backgrounds/` | Wallpapers, intros, loops |
 | `preview.png` | Theme switcher preview |
 | `icon.txt` / `logo.txt` (+ `about.txt` / `screensaver.txt`) | About and screensaver **ASCII** branding |
-| `icon.png` / `logo.png` | The same marks as images |
+| `icon.png` / `logo.png` | Noctalia's official logo, the owl on the moon, as images |
 
 ### Branding (About / screensaver)
 
@@ -132,8 +131,9 @@ the one-paste install.
 
 - **[Noctalia](https://github.com/noctalia-dev/noctalia-shell)** (MIT, © Noctalia
   Authors): the palette, the wallpaper (`assets/noctalia-wallpaper.png`) and the
-  owl-and-moon mark (`assets/noctalia.svg`), which the About ASCII and
-  `icon.png` are drawn from. Its MIT notice is in `LICENSE.noctalia`.
+  owl-and-moon logo (`assets/noctalia.svg`, and the same logo from
+  assets.noctalia.dev that tops Noctalia's own README), which the About ASCII,
+  `icon.png` and `logo.png` are drawn from. Its MIT notice is in `LICENSE.noctalia`.
 - Photographs from Wallhaven: `48p2kk` (full moon, by poune), `zxolkj`
   (crescent clouds, by Philos), `zm9yry` (crescent stars), `0p8d2p` (Milky Way).
   The last two uploaders' accounts are deleted. If one is yours and you'd like
