@@ -138,9 +138,10 @@ community color schemes instead, and that's how I found the official themes
 and their per-app ports, and which apps each one covers.
 
 When I came back with Omarchy 4.0.x, I started doing the same for whatever I
-could. Rounds two and three came while I waited on the 4.5 and 4.6 release
-candidates and reacted to what Omarchy changed. That's when it got crazy and
-I went after more apps, like LibreOffice with
+could. Rounds two and three came while the 4.5 and 4.6 release candidates
+were on their way to stable. I'd react to what Omarchy changed and, while
+waiting, take another look at all this. That's when it got crazy and I went
+after more apps, like LibreOffice with
 [OmaOffice](https://github.com/AlxWolfenstein97/omaoffice). Among Noctalia's
 community color schemes I'd also noticed ports of themes that used to be
 Omarchy-only, like Osaka Jade. So porting the other way round, Noctalia to
