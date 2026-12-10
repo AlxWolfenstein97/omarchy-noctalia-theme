@@ -128,6 +128,20 @@ carry it into terminals, GTK, Qt, btop, Firefox and more. That's the idea the
 whole Oma* family is built on: give every app the theme's color data and let
 it follow. Noctalia did it first and did it well.
 
+Its engine goes a long way with templates alone. Noctalia has a Catppuccin
+port, but its own palette grew on me anyway. In the 4.x days its templates
+covered so much that I could fill the leftover gaps with Catppuccin's official
+ports instead of writing templates of my own. That's where I learned how GTK
+and Qt theming really work. If you want to try it preconfigured with Hyprland
+or niri, CachyOS ships a good current 5.x as of writing. Noctalia ships barely
+any wallpapers and leans on a big set of community color schemes instead.
+
+By then I was already theming and extending Omarchy's own theming bits. So I
+went through the official ports of the themes Omarchy ships, looking at which
+apps each one covers, for more things to theme. That's how
+[OmaOffice](https://github.com/AlxWolfenstein97/omaoffice) and LibreOffice
+happened, for example.
+
 So this theme takes Noctalia's colors as they are, puts its own wallpaper
 first, and lets the plugins below spread them across the rest of the desktop.
 If you like the look and want the real thing, go try
@@ -153,7 +167,7 @@ places it still leaves on their defaults.
 |--------|----------------|
 | **[Chroma](https://github.com/AlxWolfenstein97/chroma)** | GTK3 / GTK4 / libadwaita apps (Qt is Omarchy's own) |
 | **[OmaOBS](https://github.com/AlxWolfenstein97/omaobs)** | OBS Studio |
-| **[OmaCursor](https://github.com/AlxWolfenstein97/omacursor)** | Mouse pointer (+ optional login screen) |
+| **[OmaCursor](https://github.com/AlxWolfenstein97/omacursor)** | Mouse pointer (the login screen keeps Omarchy’s own) |
 | **[OmaHud](https://github.com/AlxWolfenstein97/omahud)** | MangoHud colors, live in game |
 | **[OmaOffice](https://github.com/AlxWolfenstein97/omaoffice)** | LibreOffice's page: paper, text, links and marks |
 | **[OmaVT](https://github.com/AlxWolfenstein97/omavt)** | Virtual console / TTY palette |
