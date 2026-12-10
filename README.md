@@ -274,5 +274,12 @@ yellow as `primary`, so the artwork doesn't hide an orange either.
 
 ## License
 
-See [LICENSE](LICENSE). Short version: do whatever you want with the theme;
-Noctalia's pieces stay under Noctalia's MIT license.
+Do whatever you want with this theme pack unless the Noctalia folks (or the
+law) say otherwise. Fork it, recolor it, ship it in a rice. No warranty —
+it's a borrowed palette and hex codes. See [LICENSE](LICENSE).
+
+The palette is Noctalia's, under their MIT license
+([`LICENSE.noctalia`](LICENSE.noctalia)), so that notice travels with any
+copy. And if this theme makes you curious, go try
+[the shell it came from](https://github.com/noctalia-dev/noctalia-shell): it's
+where the itch to theme everything started.
