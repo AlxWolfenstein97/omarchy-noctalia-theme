@@ -24,7 +24,7 @@ Noctalia itself. **Not affiliated with or endorsed by the Noctalia project.**
 
 ## Install
 
-Open the Omarchy menu (`Super + Alt + Space`), pick **Install > Style >
+Open the Omarchy menu, pick **Install > Style >
 Theme** and paste this address:
 
 ```
