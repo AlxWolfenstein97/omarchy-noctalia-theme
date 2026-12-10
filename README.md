@@ -84,12 +84,11 @@ yellow as `primary`, so the artwork doesn't hide an orange either.
 | 4 | Milky Way over a quiet house | ✓ | |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent | none, on purpose | none, on purpose |
 
-**The last wall** is the OMARCHY wordmark wall that Omarchy's own stock themes
-ship as `omarchy.webp`: Omarchy's `logo.svg` in `accent`, centered on
-`background`, at the same size and position. It's here for anyone who'd
-rather have plain colors that match, the same way the boot splash, login and
-shutdown screens now follow the theme. It stays completely still: no intro,
-no loop.
+**The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
+ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
+`accent`, centered on `background`, at the same size and position. It's here
+for anyone who'd rather have plain colors that match the theme. It stays
+completely still: no intro, no loop.
 
 **Intros and loops.** Each wallpaper has an intro in
 `backgrounds/intros/<wallpaper-stem>.mp4` that rises out of the theme's
@@ -193,8 +192,9 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omacursor.git --enable --
 omarchy plugin add https://github.com/AlxWolfenstein97/omahud.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omaoffice.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omavt.git --enable --yes
-# Limine installs only (for example Omarchy on legacy BIOS). A typical UEFI
-# install boots systemd-boot, which has no menu colors to theme:
+# Limine installs only: older installs, BIOS machines, Intel Macs and some
+# installs alongside Windows (`omarchy boot backend` tells you). A new UEFI
+# install usually boots systemd-boot, which has no menu colors to theme:
 # omarchy plugin add https://github.com/AlxWolfenstein97/omaboot.git --enable --yes
 ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh
 ```
