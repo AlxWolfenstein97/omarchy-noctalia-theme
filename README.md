@@ -146,14 +146,18 @@ They don't depend on each other. Pick what you want, or run the lot.
 
 ### The big sweep
 
+Omarchy 4.6 already themes Qt apps and icons itself. These plugins pick up the
+places it still leaves on their defaults.
+
 | Plugin | What it themes |
 |--------|----------------|
-| **[Chroma](https://github.com/AlxWolfenstein97/chroma)** | GTK3 / GTK4 / libadwaita apps |
+| **[Chroma](https://github.com/AlxWolfenstein97/chroma)** | GTK3 / GTK4 / libadwaita apps (Qt is Omarchy's own) |
 | **[OmaOBS](https://github.com/AlxWolfenstein97/omaobs)** | OBS Studio |
 | **[OmaCursor](https://github.com/AlxWolfenstein97/omacursor)** | Mouse pointer (+ optional login screen) |
 | **[OmaHud](https://github.com/AlxWolfenstein97/omahud)** | MangoHud colors, live in game |
+| **[OmaOffice](https://github.com/AlxWolfenstein97/omaoffice)** | LibreOffice's page: paper, text, links and marks |
 | **[OmaVT](https://github.com/AlxWolfenstein97/omavt)** | Virtual console / TTY palette |
-| **[OmaBoot](https://github.com/AlxWolfenstein97/omaboot)** | Limine boot menu colors (niche on typical 4.6 UEFI systemd-boot installs) |
+| **[OmaBoot](https://github.com/AlxWolfenstein97/omaboot)** | Limine boot menu colors (Limine installs only) |
 
 **Boom-in: one paste.** `--enable --yes` skips the per-plugin prompts, then
 arm-all arms everything that's installed. Leave out any `plugin add` line you
@@ -164,8 +168,10 @@ omarchy plugin add https://github.com/AlxWolfenstein97/chroma.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omaobs.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omacursor.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omahud.git --enable --yes
+omarchy plugin add https://github.com/AlxWolfenstein97/omaoffice.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omavt.git --enable --yes
-# Optional / niche on typical UEFI Omarchy 4.6 (Limine-backed installs):
+# Limine installs only (for example Omarchy on legacy BIOS). A typical UEFI
+# install boots systemd-boot, which has no menu colors to theme:
 # omarchy plugin add https://github.com/AlxWolfenstein97/omaboot.git --enable --yes
 ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh
 ```
@@ -197,8 +203,9 @@ only the packages they recorded pulling.
   follows Omarchy themes live, so chat matches the rest of the desktop.
 - **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync)**: the Steam client
   follows Omarchy themes live, so your game library matches the rest of the desktop.
-- **[OMCP](https://github.com/btsouth/omarchy-omcp)**: MCP desktop bridge, used
-  to build and check this theme.
+- **[OMCP](https://github.com/btsouth/omarchy-omcp)**: MCP desktop bridge. It lets
+  an AI agent switch themes, arrange windows and take screenshots, which is how
+  this theme gets checked and shot.
 
 Browse more on the [Omarchy Plugins](https://plugins.omarchy.org/) site.
 
