@@ -82,11 +82,11 @@ yellow as `primary`, so the artwork doesn't hide an orange either.
 | 2 | Crescent above lavender clouds | ✓ | |
 | 3 | Crescent in a starfield | ✓ | |
 | 4 | Milky Way over a quiet house | ✓ | |
-| last | `omarchy.png`: the Omarchy mark in the theme's accent | none, on purpose | none, on purpose |
+| last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent | none, on purpose | none, on purpose |
 
-**The last wall** is the one Omarchy draws for a theme that ships no
-wallpapers: the Omarchy mark in `accent` on `background`, made with Omarchy's
-own `omarchy-theme-bg-generate`. It's here as a real wall for anyone who'd
+**The last wall** is the OMARCHY wordmark wall that Omarchy's own stock themes
+ship as `omarchy.webp`: Omarchy's `logo.svg` in `accent`, centered on
+`background`, at the same size and position. It's here for anyone who'd
 rather have plain colors that match, the same way the boot splash, login and
 shutdown screens now follow the theme. It stays completely still: no intro,
 no loop.
