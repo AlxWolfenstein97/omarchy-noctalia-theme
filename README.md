@@ -9,8 +9,8 @@ This one isn't part of the game theme pack. It's a thank-you. Before I came
 back to Omarchy I ran Archinstall + Hyprland + Noctalia + Catppuccin, and
 Noctalia's theming engine is where the itch to theme *everything* started
 ([Chroma](https://github.com/AlxWolfenstein97/chroma#readme) tells that story).
-Every Oma* plugin has been crediting Noctalia for a while, so it was time it
-got a theme of its own.
+Chroma and the game theme READMEs have been crediting Noctalia for a while, so
+it was time it got a theme of its own.
 
 No Omarchy port of the Noctalia palette turned up, only a
 [menu port](https://github.com/Misakait/noctalia-omarchy-menu) for running
@@ -119,13 +119,88 @@ so About's sheen animation runs over the owl. Skip the `cp` lines if you
 already have your own marks in `~/.config/omarchy/branding/`, or back those up
 first.
 
+## Why Noctalia gets its own theme
+
+Noctalia is a Quickshell desktop shell with a calm, cozy look: a sleepy owl on
+a crescent moon, soft lavender and moon yellow on deep indigo. What hooked me
+was its theming engine. One palette, a set of color roles, and templates that
+carry it into terminals, GTK, Qt, btop, Firefox and more. That's the idea the
+whole Oma* family is built on: give every app the theme's color data and let
+it follow. Noctalia did it first and did it well.
+
+So this theme takes Noctalia's colors as they are, puts its own wallpaper
+first, and lets the plugins below spread them across the rest of the desktop.
+If you like the look and want the real thing, go try
+[Noctalia](https://docs.noctalia.dev/noctalia/getting-started/installation/)
+itself.
+
 ## Extend further with plugins
 
-This repo is **palette + assets**. Omarchy already colors the shell, terminals
-and editor from `colors.toml`. The Oma* plugins push that further and work with
-every theme, this one included. See
-[Chroma](https://github.com/AlxWolfenstein97/chroma#readme) for the family and
-the one-paste install.
+This repo is **palette + assets** on purpose. Omarchy already
+color-coordinates the shell, terminals and editor from `colors.toml`. The
+plugins below push that as far as it can reasonably go. They're optional
+extenders, not theme baggage: the theme works without them, and they work with
+every theme, not just this one.
+
+They don't depend on each other. Pick what you want, or run the lot.
+
+### The big sweep
+
+| Plugin | What it themes |
+|--------|----------------|
+| **[Chroma](https://github.com/AlxWolfenstein97/chroma)** | GTK3 / GTK4 / libadwaita apps |
+| **[OmaOBS](https://github.com/AlxWolfenstein97/omaobs)** | OBS Studio |
+| **[OmaCursor](https://github.com/AlxWolfenstein97/omacursor)** | Mouse pointer (+ optional login screen) |
+| **[OmaHud](https://github.com/AlxWolfenstein97/omahud)** | MangoHud colors, live in game |
+| **[OmaVT](https://github.com/AlxWolfenstein97/omavt)** | Virtual console / TTY palette |
+| **[OmaBoot](https://github.com/AlxWolfenstein97/omaboot)** | Limine boot menu colors (niche on typical 4.6 UEFI systemd-boot installs) |
+
+**Boom-in: one paste.** `--enable --yes` skips the per-plugin prompts, then
+arm-all arms everything that's installed. Leave out any `plugin add` line you
+don't want. Sudo may ask once.
+
+```bash
+omarchy plugin add https://github.com/AlxWolfenstein97/chroma.git --enable --yes
+omarchy plugin add https://github.com/AlxWolfenstein97/omaobs.git --enable --yes
+omarchy plugin add https://github.com/AlxWolfenstein97/omacursor.git --enable --yes
+omarchy plugin add https://github.com/AlxWolfenstein97/omahud.git --enable --yes
+omarchy plugin add https://github.com/AlxWolfenstein97/omavt.git --enable --yes
+# Optional / niche on typical UEFI Omarchy 4.6 (Limine-backed installs):
+# omarchy plugin add https://github.com/AlxWolfenstein97/omaboot.git --enable --yes
+~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh
+```
+
+**Boom-out: one paste.** Tears down every installed family plugin and drops
+only the packages they recorded pulling.
+
+```bash
+~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/wipe-all-family.sh
+```
+
+**Piece-meal:** each plugin's README has its own install and uninstall.
+
+### Browser
+
+- **[OmaWeb](https://github.com/AlxWolfenstein97/omaweb)**: reshapes the
+  official Catppuccin userstyles bundle to the active theme and paints it with
+  a small extension of its own. Theme switches repaint open tabs live. Works in
+  Google Chrome, Chromium, Brave and Edge. Install steps are on its README.
+
+### Shell
+
+- **[OmaMenu](https://github.com/AlxWolfenstein97/omamenu)**: the stock menu,
+  with highlighted rows that scroll far enough to read.
+
+### Already solved elsewhere (gladly)
+
+- **[Omacord](https://github.com/ASwenia/omacord)**: Vesktop / Vencord Discord
+  follows Omarchy themes live:  
+  `omarchy plugin add https://github.com/ASwenia/omacord --enable`
+- **[OMCP](https://github.com/btsouth/omarchy-omcp)**: MCP desktop bridge, used
+  to build and check this theme:  
+  `omarchy plugin add https://github.com/btsouth/omarchy-omcp --enable`
+
+Browse more on the [Omarchy Plugins](https://plugins.omarchy.org/) site.
 
 ## Credits / legal-ish
 
