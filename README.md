@@ -135,10 +135,13 @@ ports instead of writing templates of my own. That's where I learned how GTK
 and Qt theming really work. Noctalia ships barely any wallpapers and leans on a
 big set of community color schemes instead. That's also how I found the
 official themes and their per-app ports in the first place, and which apps each
-one covers. Those gave me ideas for more things to theme once I was extending
-Omarchy's theming. That's how
-[OmaOffice](https://github.com/AlxWolfenstein97/omaoffice) and LibreOffice
-happened, for example.
+one covers. Those gave me ideas for more things to theme once I came back
+around to Omarchy, first 4.5 and now 4.6, and kept extending its theming.
+That's how [OmaOffice](https://github.com/AlxWolfenstein97/omaoffice) and
+LibreOffice happened, for example. Among Noctalia's huge pile of community
+color schemes I also noticed ports of themes that used to be Omarchy-only, like
+Osaka Jade. So porting the other way round, Noctalia to Omarchy, felt
+warranted.
 
 If you want to try Noctalia preconfigured with Hyprland or niri, CachyOS ships
 a good current 5.x as of writing. CachyOS didn't offer Hyprland with Noctalia
