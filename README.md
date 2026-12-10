@@ -196,6 +196,11 @@ only the packages they recorded pulling.
 - **[Omacord](https://github.com/ASwenia/omacord)**: Vesktop / Vencord Discord
   follows Omarchy themes live:  
   `omarchy plugin add https://github.com/ASwenia/omacord --enable`
+- **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync)**: the Steam
+  client follows Omarchy themes live, through Millennium. Install
+  Millennium first (`yay -S millennium`), then pick **Omarchy** once under
+  Millennium → Themes:  
+  `omarchy plugin add https://github.com/Lik1ch/omarchy-steam-theme-sync --enable`
 - **[OMCP](https://github.com/btsouth/omarchy-omcp)**: MCP desktop bridge, used
   to build and check this theme:  
   `omarchy plugin add https://github.com/btsouth/omarchy-omcp --enable`
