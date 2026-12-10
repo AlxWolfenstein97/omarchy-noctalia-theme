@@ -132,15 +132,17 @@ Its engine goes a long way with templates alone. Noctalia has a Catppuccin
 port, but its own palette grew on me anyway. In the 4.x days its templates
 covered so much that I could fill the leftover gaps with Catppuccin's official
 ports instead of writing templates of my own. That's where I learned how GTK
-and Qt theming really work. If you want to try it preconfigured with Hyprland
-or niri, CachyOS ships a good current 5.x as of writing. Noctalia ships barely
-any wallpapers and leans on a big set of community color schemes instead.
-
-By then I was already theming and extending Omarchy's own theming bits. So I
-went through the official ports of the themes Omarchy ships, looking at which
-apps each one covers, for more things to theme. That's how
+and Qt theming really work. Noctalia ships barely any wallpapers and leans on a
+big set of community color schemes instead. That's also how I found the
+official themes and their per-app ports in the first place, and which apps each
+one covers. Those gave me ideas for more things to theme once I was extending
+Omarchy's theming. That's how
 [OmaOffice](https://github.com/AlxWolfenstein97/omaoffice) and LibreOffice
 happened, for example.
+
+If you want to try Noctalia preconfigured with Hyprland or niri, CachyOS ships
+a good current 5.x as of writing. CachyOS didn't offer Hyprland with Noctalia
+when I started, which is why I went with plain Arch.
 
 So this theme takes Noctalia's colors as they are, puts its own wallpaper
 first, and lets the plugins below spread them across the rest of the desktop.
