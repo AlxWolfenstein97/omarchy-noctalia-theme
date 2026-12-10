@@ -1,0 +1,42 @@
+mode = "dark"
+
+# Noctalia — a port of the Noctalia shell's built-in "Noctalia" dark palette
+# (noctalia-dev/noctalia-shell, src/theme/builtin_palettes.cpp, MIT).
+# Moonlit indigo night with a pale moon-yellow accent. Values are taken
+# 1:1 from upstream; only orange, brown and the background steps are derived.
+accent = "#f7e9a8"          # primary
+selection = "#42476c"       # terminal selection_bg
+muted = "#8589ac"           # bright black
+
+background = "#15162e"      # surface
+dark_background = "#101025" # midway surface → shadow
+darker_background = "#0b0c1b" # shadow
+lighter_background = "#20213d" # surface_container
+
+foreground = "#ece9f4"      # on_surface
+dark_foreground = "#a5a7c6" # on_surface_variant
+light_foreground = "#dbd9e8" # normal white
+bright_foreground = "#f5f1fa" # bright white
+
+# Moon → night dual border (primary → secondary), like the rest of the family
+hyprland_active_border = "rgba(f7e9a8ee) rgba(b3b8edee) 45deg"
+hyprland_inactive_border = "rgba(3e4166aa)" # outline_variant
+
+red = "#e78b9d"
+yellow = "#f3e09d"
+orange = "#edb69d"          # derived: midpoint of Noctalia's normal red and yellow
+green = "#a5d19c"
+cyan = "#96d2cc"
+blue = "#a3b6eb"
+magenta = "#c3a4dd"
+brown = "#816665"           # derived: orange mixed 50/50 into surface
+
+bright_red = "#f3a0b0"
+bright_yellow = "#faebb4"
+bright_green = "#b8e1b1"
+bright_cyan = "#ade3dc"
+bright_blue = "#b9c8f5"
+bright_magenta = "#d5b8ec"
+
+# Noctalia's secondary lavender, for the app icons
+icon_mark = "#b3b8ed"
