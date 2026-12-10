@@ -129,23 +129,26 @@ whole Oma* family is built on: give every app the theme's color data and let
 it follow. Noctalia did it first and did it well.
 
 Its engine goes a long way with templates alone. Noctalia has a Catppuccin
-port, but its own palette grew on me anyway. In the 4.x days its templates
-covered so much that I could fill the leftover gaps with Catppuccin's official
-ports instead of writing templates of my own. That's where I learned how GTK
-and Qt theming really work. Noctalia ships barely any wallpapers and leans on a
-big set of community color schemes instead. That's also how I found the
-official themes and their per-app ports in the first place, and which apps each
-one covers. Those gave me ideas for more things to theme once I came back
-around to Omarchy, first 4.5 and now 4.6, and kept extending its theming.
-That's how [OmaOffice](https://github.com/AlxWolfenstein97/omaoffice) and
-LibreOffice happened, for example. Among Noctalia's huge pile of community
-color schemes I also noticed ports of themes that used to be Omarchy-only, like
-Osaka Jade. So porting the other way round, Noctalia to Omarchy, felt
-warranted.
+port, but its own palette grew on me anyway. Back in Omarchy 3.x the theming
+was leaner, so I went to Noctalia 4.x. Its templates covered so much that I
+could fill the leftover gaps with Catppuccin's official ports instead of
+writing templates of my own. That's where I learned how GTK and Qt theming
+really work. Noctalia ships barely any wallpapers and leans on a big set of
+community color schemes instead, and that's how I found the official themes
+and their per-app ports, and which apps each one covers.
+
+When I came back with Omarchy 4.0.x, I started doing the same for whatever I
+could. Rounds two and three came while I waited on the 4.5 and 4.6 release
+candidates and reacted to what Omarchy changed. That's when it got crazy and
+I went after more apps, like LibreOffice with
+[OmaOffice](https://github.com/AlxWolfenstein97/omaoffice). Among Noctalia's
+community color schemes I'd also noticed ports of themes that used to be
+Omarchy-only, like Osaka Jade. So porting the other way round, Noctalia to
+Omarchy, felt warranted.
 
 If you want to try Noctalia preconfigured with Hyprland or niri, CachyOS ships
-a good current 5.x as of writing. CachyOS didn't offer Hyprland with Noctalia
-when I started, which is why I went with plain Arch.
+a good current 5.x as of writing. It didn't offer Hyprland with Noctalia when
+I started, which is why I went with plain Arch.
 
 So this theme takes Noctalia's colors as they are, puts its own wallpaper
 first, and lets the plugins below spread them across the rest of the desktop.
