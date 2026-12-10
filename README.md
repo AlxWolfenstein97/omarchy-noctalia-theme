@@ -198,8 +198,7 @@ only the packages they recorded pulling.
 - **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync)**: the Steam client
   follows Omarchy themes live, so your game library matches the rest of the desktop.
 - **[OMCP](https://github.com/btsouth/omarchy-omcp)**: MCP desktop bridge, used
-  to build and check this theme:  
-  `omarchy plugin add https://github.com/btsouth/omarchy-omcp --enable`
+  to build and check this theme.
 
 Browse more on the [Omarchy Plugins](https://plugins.omarchy.org/) site.
 
