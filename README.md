@@ -149,7 +149,8 @@ Other people's plugins that already do the job, gladly:
   that lets an AI agent switch themes, arrange windows and take screenshots,
   which is how this theme gets checked and shot.
 
-Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/).
+Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
+or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
 
 ## Why Noctalia gets its own theme
 
