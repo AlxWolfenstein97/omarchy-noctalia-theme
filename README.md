@@ -125,8 +125,8 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omavt.git --enable --yes
 # install usually boots systemd-boot, which has no menu colors to theme:
 # omarchy plugin add https://github.com/AlxWolfenstein97/omaboot.git --enable --yes
 ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh
-# My way, uncomment what you want. Root apps (sudo bleachbit) themed too,
-# instead of the line above (the trade is in Chroma's README):
+# My way, uncomment what you want. Root GTK apps (sudo bleachbit) follow
+# live too, instead of the line above (the trade is in Chroma's README):
 # ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh --with-root
 # Open GTK4 windows repaint live: SaneAspect's gtk4-live-css, built here
 # for your channel's gtk4 and rebuilt by updates (a few minutes; Chroma's README):
