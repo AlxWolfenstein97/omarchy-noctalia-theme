@@ -125,12 +125,13 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omavt.git --enable --yes
 # install usually boots systemd-boot, which has no menu colors to theme:
 # omarchy plugin add https://github.com/AlxWolfenstein97/omaboot.git --enable --yes
 ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh
-# Or, instead of the line above, also theme apps you run as root, like
-# `sudo bleachbit` (Chroma's README says what root then reads from you):
+# My way, uncomment what you want. Root apps (sudo bleachbit) themed too,
+# instead of the line above (the trade is in Chroma's README):
 # ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh --with-root
-# Open GTK4 windows repaint live too with SaneAspect's gtk4-live-css, a GTK4
-# build you install by its own instructions:
-# https://github.com/saneaspect/gtk4-live-css
+# Open GTK4 windows repaint live: SaneAspect's gtk4-live-css, from their
+# unsigned repo; say yes when pacman offers to swap gtk4:
+# printf '\n[saneaspect]\nSigLevel = Optional TrustAll\nServer = https://github.com/saneaspect/gtk4-live-css/releases/download/repo\n' | sudo tee -a /etc/pacman.conf >/dev/null
+# sudo pacman -Syu gtk4-live-css
 # Websites:
 omarchy plugin add https://github.com/AlxWolfenstein97/omaweb.git --enable --yes
 ~/.config/omarchy/plugins/io.github.alxwolfenstein97.omaweb/install.sh --yes
