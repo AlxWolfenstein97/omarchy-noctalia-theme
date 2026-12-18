@@ -151,6 +151,8 @@ Other people's plugins that already do the job, gladly:
   Discord follows Omarchy themes live.
 - **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync):**
   the Steam client follows Omarchy themes live.
+  Both look their best on dark themes; on light ones a few spots are still
+  hard to read, so your mileage may vary.
 - **[OMCP](https://github.com/btsouth/omarchy-omcp):** an MCP desktop bridge
   that lets an AI agent switch themes, arrange windows and take screenshots,
   which is how this theme gets checked and shot.
