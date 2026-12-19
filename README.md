@@ -56,9 +56,9 @@ Coming back to it later? Pick **Noctalia** in **Appearance > Theme**.
 | 4 | Milky Way over a quiet house | ✓ | |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent | none, on purpose | none, on purpose |
 
-Each wallpaper starts with a short intro clip that rises out of the theme's
-colors and settles on the picture, and the first one also has a slow loop.
-They were made with a small scripted generator. I'm mostly blind, so they look
+Each wallpaper but the last starts with a short intro clip that rises out of
+the theme's colors and settles on the picture, and the first one also has a
+slow loop. I'm mostly blind, so they look
 cool to me, but a well-sighted person might fairly call them trash. If that's
 you: swap in your own, or turn intros off with
 `omarchy theme bg intro disable`.
@@ -78,7 +78,8 @@ Everything above is Omarchy's own way of applying a theme. These extras go furth
 
 The theme already colors everything Omarchy themes. These plugins of mine
 carry the same colors further, and they work with every theme, not just this
-one. They're optional and don't need each other: pick what you want.
+one. They're optional and don't need each other, though a few do more
+together (OmaSteam and OmaChat with OmaWeb): pick what you want.
 
 | Plugin | What it themes |
 |--------|----------------|
@@ -110,30 +111,25 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omavt.git --enable --yes
 # installs alongside Windows (`omarchy boot backend` tells you). A new UEFI
 # install usually boots systemd-boot, which has no menu colors to theme:
 # omarchy plugin add https://github.com/AlxWolfenstein97/omaboot.git --enable --yes
-~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh
-# My way, uncomment what you want. Root GTK apps (sudo bleachbit) follow
-# live too, instead of the line above (the trade is in Chroma's README):
-# ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh --with-root
-# Open GTK4 windows repaint live: SaneAspect's gtk4-live-css, built here
-# for your channel's gtk4 and rebuilt by updates (a few minutes; Chroma's README):
-# ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/bin/chroma-gtk4-live on
 # Websites:
 omarchy plugin add https://github.com/AlxWolfenstein97/omaweb.git --enable --yes
-~/.config/omarchy/plugins/io.github.alxwolfenstein97.omaweb/install.sh --yes
 # Steam: install it first from the Omarchy menu (Install > Gaming > Steam),
 # then uncomment (OmaSteam's README has the rest):
 # omarchy plugin add https://github.com/AlxWolfenstein97/omasteam.git --enable --yes
-# ~/.config/omarchy/plugins/io.github.alxwolfenstein97.omasteam/install.sh --yes
 # Discord: the web app Omarchy ships, or the client you pick in OmaChat's README:
 # omarchy plugin add https://github.com/AlxWolfenstein97/omachat.git --enable --yes
-# ~/.config/omarchy/plugins/io.github.alxwolfenstein97.omachat/install.sh --yes
+# Open GTK4 windows repaint live: SaneAspect's gtk4-live-css, built here
+# for your channel's gtk4 and rebuilt by updates (a few minutes; Chroma's README):
+# ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/bin/chroma-gtk4-live on
+# Last: set up everything added above in one go. Add --with-root and GTK apps
+# run as root follow the theme too (the trade is in Chroma's README):
+~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh
 ```
 
 **All of them gone again**, with only the packages they installed removed:
 
 ```bash
 ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/wipe-all-family.sh
-~/.config/omarchy/plugins/io.github.alxwolfenstein97.omaweb/uninstall.sh --yes
 ```
 
 Each plugin's README covers installing and removing it on its own.
@@ -245,9 +241,10 @@ git clone https://github.com/AlxWolfenstein97/omarchy-noctalia-theme.git ~/.conf
 omarchy theme set "Noctalia"
 ```
 
-Intros live in `backgrounds/intros/<wallpaper-stem>.mp4`. Omarchy 4.5 plays
-them on a theme switch, and 4.6 also when you change wallpaper within the
-theme. Loops in `backgrounds/loops/` are a 4.6 option.
+Intros live in `backgrounds/intros/<wallpaper-stem>.mp4` and play when you
+switch to the theme or to that wallpaper. The loop lives in
+`backgrounds/loops/<wallpaper-stem>.mp4` and plays after the intro (not on
+battery, with animations off, or in a virtual machine).
 
 ### Colors, straight from Noctalia
 
