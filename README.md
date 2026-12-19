@@ -69,28 +69,12 @@ ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
 for anyone who'd rather have plain colors that match the theme. It stays
 completely still: no intro, no loop.
 
-## About and screensaver art (optional)
+## There's more
 
-Omarchy's About screen and screensaver can show this theme's own text art. To
-use it, paste:
+Everything above is Omarchy's own way of applying a theme. These extras go further, and each is optional.
 
-```bash
-cp ~/.config/omarchy/themes/noctalia/about.txt ~/.config/omarchy/branding/about.txt
-cp ~/.config/omarchy/themes/noctalia/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
-```
-
-Skip this if you already have your own art in `~/.config/omarchy/branding/`,
-or back it up first: that folder is really meant for *your* marks, and
-there's no need to bring mine. Run the two lines again whenever you come back
-to this theme. You can also change the text by hand in **Appearance >
-Branding > About** (or **Screensaver**) **> Edit Text**.
-
-The `logo.png` and `icon.png` files are the same marks as pictures, for this
-page and for **Set From Image**. In my experience Omarchy's picture-to-text
-step is a bit finicky with color and boxes, so the text files are the good
-path.
-
-## Make the rest of the desktop match
+<details>
+<summary><strong>Make the rest of the desktop match</strong> (my plugins, for every theme)</summary>
 
 The theme already colors everything Omarchy themes. These plugins of mine
 carry the same colors further, and they work with every theme, not just this
@@ -162,6 +146,32 @@ Someone else's plugin, gladly:
 
 Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
 or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
+
+</details>
+
+<details>
+<summary><strong>This theme's About and screensaver art</strong></summary>
+
+Omarchy's About screen and screensaver can show this theme's own text art. To
+use it, paste:
+
+```bash
+cp ~/.config/omarchy/themes/noctalia/about.txt ~/.config/omarchy/branding/about.txt
+cp ~/.config/omarchy/themes/noctalia/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
+```
+
+Skip this if you already have your own art in `~/.config/omarchy/branding/`,
+or back it up first: that folder is really meant for *your* marks, and
+there's no need to bring mine. Run the two lines again whenever you come back
+to this theme. You can also change the text by hand in **Appearance >
+Branding > About** (or **Screensaver**) **> Edit Text**.
+
+The `logo.png` and `icon.png` files are the same marks as pictures, for this
+page and for **Set From Image**. In my experience Omarchy's picture-to-text
+step is a bit finicky with color and boxes, so the text files are the good
+path.
+
+</details>
 
 ## Why Noctalia gets its own theme
 
