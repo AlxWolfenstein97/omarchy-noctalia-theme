@@ -101,6 +101,8 @@ one. They're optional and don't need each other: pick what you want.
 | **[Chroma](https://github.com/AlxWolfenstein97/chroma)** | GTK apps: Papers, GNOME Disks, BleachBit, LibreOffice's toolbars |
 | **[OmaOffice](https://github.com/AlxWolfenstein97/omaoffice)** | LibreOffice's page: paper, text, links and marks |
 | **[OmaWeb](https://github.com/AlxWolfenstein97/omaweb)** | Websites, in Google Chrome, Chromium, Brave and Edge |
+| **[OmaSteam](https://github.com/AlxWolfenstein97/omasteam)** | Steam, and with OmaWeb its store and community pages (install Steam first) |
+| **[OmaChat](https://github.com/AlxWolfenstein97/omachat)** | Discord: Vesktop and other clients, and with OmaWeb the web app |
 | **[OmaCursor](https://github.com/AlxWolfenstein97/omacursor)** | The mouse pointer |
 | **[OmaOBS](https://github.com/AlxWolfenstein97/omaobs)** | OBS Studio (install OBS first) |
 | **[OmaHud](https://github.com/AlxWolfenstein97/omahud)** | MangoHud's in-game overlay (install Gaming Tools first) |
@@ -134,6 +136,13 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omavt.git --enable --yes
 # Websites:
 omarchy plugin add https://github.com/AlxWolfenstein97/omaweb.git --enable --yes
 ~/.config/omarchy/plugins/io.github.alxwolfenstein97.omaweb/install.sh --yes
+# Steam: install it first from the Omarchy menu (Install > Gaming > Steam),
+# then uncomment (OmaSteam's README has the rest):
+# omarchy plugin add https://github.com/AlxWolfenstein97/omasteam.git --enable --yes
+# ~/.config/omarchy/plugins/io.github.alxwolfenstein97.omasteam/install.sh --yes
+# Discord: the web app Omarchy ships, or the client you pick in OmaChat's README:
+# omarchy plugin add https://github.com/AlxWolfenstein97/omachat.git --enable --yes
+# ~/.config/omarchy/plugins/io.github.alxwolfenstein97.omachat/install.sh --yes
 ```
 
 **All of them gone again**, with only the packages they installed removed:
@@ -145,14 +154,8 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omaweb.git --enable --yes
 
 Each plugin's README covers installing and removing it on its own.
 
-Other people's plugins that already do the job, gladly:
+Someone else's plugin, gladly:
 
-- **[Omacord](https://github.com/ASwenia/omacord):** Vesktop / Vencord
-  Discord follows Omarchy themes live.
-- **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync):**
-  the Steam client follows Omarchy themes live.
-  Both look their best on dark themes; on light ones a few spots are still
-  hard to read, so your mileage may vary.
 - **[OMCP](https://github.com/btsouth/omarchy-omcp):** an MCP desktop bridge
   that lets an AI agent switch themes, arrange windows and take screenshots,
   which is how this theme gets checked and shot.
