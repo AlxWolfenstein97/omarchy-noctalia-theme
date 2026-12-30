@@ -54,7 +54,7 @@ Coming back to it later? Pick **Noctalia** in **Appearance > Theme**.
 | 2 | Crescent above lavender clouds | ✓ | |
 | 3 | Crescent in a starfield | ✓ | |
 | 4 | Milky Way over a quiet house | ✓ | |
-| last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent | none, on purpose | none, on purpose |
+| last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent | a glance of light | none, on purpose |
 
 Each wallpaper but the last starts with a short intro clip that rises out of
 the theme's colors and settles on the picture, and the first one also has a
@@ -66,8 +66,9 @@ you: swap in your own, or turn intros off with
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
 `accent`, centered on `background`, at the same size and position. It's here
-for anyone who'd rather have plain colors that match the theme. It stays
-completely still: no intro, no loop.
+for anyone who'd rather have plain colors that match the theme. When you
+switch to it, a glance of light crosses the letters once, like on Omarchy's
+About screen. After that it stays completely still.
 
 ## There's more
 
@@ -215,7 +216,7 @@ All from games: [Asphalt Legends](https://github.com/AlxWolfenstein97/omarchy-as
 | `colors.toml` | The palette: the theme itself |
 | `keyboard.rgb` | Keyboard backlight color |
 | `backgrounds/` | Wallpapers |
-| `backgrounds/intros/` | One intro clip per wallpaper, named after it (all but the wordmark) |
+| `backgrounds/intros/` | One intro clip per wallpaper, named after it |
 | `backgrounds/loops/` | The looping clip for the first wallpaper |
 | `preview.png` | The picture in Omarchy's theme picker |
 | `icon.txt` / `logo.txt`, `about.txt` / `screensaver.txt` | About and screensaver text art |
