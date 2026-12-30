@@ -134,12 +134,6 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omaweb.git --enable --yes
 
 Each plugin's README covers installing and removing it on its own.
 
-Someone else's plugin, gladly:
-
-- **[OMCP](https://github.com/btsouth/omarchy-omcp):** an MCP desktop bridge
-  that lets an AI agent switch themes, arrange windows and take screenshots,
-  which is how this theme gets checked and shot.
-
 Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
 or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
 
