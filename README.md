@@ -137,6 +137,8 @@ Each plugin's README covers installing and removing it on its own.
 
 Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
 or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
+OmaOffice, OmaSteam and OmaChat aren't on there, only on GitHub; the links above
+go straight to them.
 
 </details>
 
