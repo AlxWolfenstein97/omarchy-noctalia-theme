@@ -49,7 +49,7 @@ Coming back to it later? Pick **Noctalia** in **Appearance > Theme**.
 
 | # | Wallpaper | Intro | Loop |
 |---|---|---|---|
-| 0 | Noctalia's own wallpaper: the owl on the moon | ✓ | glow: the moon and owl breathe softly |
+| 0 | Noctalia's own wallpaper: the owl on the moon | ✓ | glow: moonlight swells around the moon, and the owl brightens with it |
 | 1 | Full moon over a violet dusk | ✓ | |
 | 2 | Crescent above lavender clouds | ✓ | |
 | 3 | Crescent in a starfield | ✓ | |
