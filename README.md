@@ -54,6 +54,7 @@ Coming back to it later? Pick **Noctalia** in **Appearance > Theme**.
 | 2 | Crescent above lavender clouds | ✓ | |
 | 3 | Crescent in a starfield | ✓ | |
 | 4 | Milky Way over a quiet house | ✓ | |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark under a crescent moon | the moonlight spreads over it | |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent | a glance of light | none, on purpose |
 
 Each wallpaper but the last starts with a short intro clip that rises out of
